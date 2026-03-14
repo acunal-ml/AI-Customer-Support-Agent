@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+crewai
+langchain-community
+chromadb

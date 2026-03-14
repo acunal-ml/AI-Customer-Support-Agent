@@ -1,0 +1,13 @@
+iOS 13 veya sonraki bir sürümünü kullanıyorsanız ve iPhone'unuzu bir yedeklemeden geri yüklemeyi veya önceki bir aygıttan aktarmayı denediyseniz Apple logosu ve ilerleme çubuğu ekranınızda bir saatten uzun süreyle görünebilir. Bu durumda aşağıdaki işlemleri yapın.
+
+iPhone'unuzun ekranındaki ilerleme çubuğunun en az bir saattir hareket etmediğinden emin olun.
+
+İlerleme çubuğu bir saatten uzun süre boyunca hareket etmediyse aygıtınızı bir bilgisayara bağlayın, ardından şu adımları izleyerek aygıtınızı kurtarma moduna geçirin:
+
+iPhone 8 ve sonraki modelleri: Sesi Aç düğmesine kısaca basın. Sesi kıs düğmesine kısaca basın. Yan düğmeyi basılı tutun. Kurtarma modu ekranını görene kadar Yan düğmeyi basılı tutmaya devam edin.
+
+iPhone 7 ve iPhone 7 Plus: Sesi Kıs düğmesi ile Uyut/Uyandır düğmesini aynı anda basılı tutun. Kurtarma modu ekranını görene kadar Sesi Kıs düğmesini basılı tutmaya devam edin.
+
+iPhone 6s ve önceki modelleri: Uyut/Uyandır düğmesi ile Ana Ekran düğmesini basılı tutun. Kurtarma modu ekranını görene kadar Ana Ekran düğmesini basılı tutmaya devam edin.
+
+macOS Catalina 10.15 veya sonraki bir sürüm yüklü bir Mac'te Finder'ı açın. macOS Mojave 10.14 veya önceki bir sürümünün yüklü olduğu Mac'te iTunes'u açın. PC kullanıyorsanız Apple Aygıtları uygulamasının veya iTunes uygulamasının en son sürümünü kullanın. Güncelleme yapmanız veya geri yüklemeniz istendiğinde Güncelle'yi seçin. Bu işlem aygıtınızı iOS'in en son sürümüne günceller. Geri Yükle'yi seçerseniz iPhone'unuz silinir.

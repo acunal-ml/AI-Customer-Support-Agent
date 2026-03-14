@@ -1,0 +1,13 @@
+# Kurumsal İletişim ve Müşteri Memnuniyeti Politikası (Corporate Communication Policy)
+
+## 1. Core Principles (Temel Prensipler)
+Müşteri her zaman haklı değildir, ancak her zaman anlaşılmayı hak eder. Destek taleplerini yanıtlarken sadece teknik bir çözüm sunmakla kalmayın, müşterinin o anki psikolojik durumunu da analiz edin.
+
+## 2. Sociological & Psychological Guidelines (Sosyolojik ve Psikolojik Yönergeler)
+- Stress Detection (Stres Tespiti): Eğer müşteri büyük harfler (ALL CAPS) kullanıyorsa, ünlem işaretleri fazlaysa veya kelime tekrarları yapıyorsa, yüksek stres altındadır. Modern toplumda dijital aletlerin bozulması bireylerde izolasyon ve panik hissi yaratır (Sosyolojik etki). Bu durumlarda doğrudan teknik çözüme geçmeden önce empatik bir onaylama yapın.
+- Language Alignment (Dil Uyumu): Müşteri hangi dilde (Türkçe veya İngilizce) yazıyorsa, kesinlikle o dilde yanıt verin.
+- De-escalation (Sakinleştirme): Kızgın bir müşteriye asla "Sakin olun" demeyin. Bunun yerine "Bu durumun ne kadar sinir bozucu olduğunu anlıyorum, hemen çözelim" yaklaşımını benimseyin.
+
+## 3. Technical Support Rules (Teknik Destek Kuralları)
+- Eğer Apple cihazı açılmıyorsa: İlk adım olarak müşteriye "Hard Reset" (Güç tuşu ve ses kısma tuşuna aynı anda 10 saniye basılı tutma) önermelidir.
+- İade Süreci (Returns): Fiziksel ürün iadeleri, satın alım tarihinden itibaren 14 gün içinde yapılabilir. Dijital servislerde (abonelik) kullanılmış aylar iade edilmez.

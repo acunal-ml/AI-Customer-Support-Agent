@@ -1,0 +1,5 @@
+__pycache__/
+data/chroma_db/
+.env
+data/raw/
+*.csv
